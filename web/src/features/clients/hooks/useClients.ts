@@ -1,10 +1,8 @@
 import { useState, useEffect } from 'react';
 import { supabase } from '@/lib/supabase';
 import { useWorkspace } from '@/hooks/useWorkspace';
-import type { Database } from '@/types/database.types';
 
-// We need to define Client type manually until we run the migration for clients table
-// Once migration is run and types are regenerated, we can use Database['public']['Tables']['clients']['Row']
+// Temporary until types are generated
 export type Client = {
   id: string;
   name: string;
@@ -19,38 +17,69 @@ export type Client = {
   updated_at: string;
 };
 
+export type CreateClientInput = {
+  name: string;
+  slug: string;
+  status?: 'active' | 'inactive';
+  primary_contact_name?: string;
+  primary_contact_email?: string;
+  website?: string;
+};
+
 export function useClients() {
   const { workspace } = useWorkspace();
   const [clients, setClients] = useState<Client[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  useEffect(() => {
-    async function fetchClients() {
-      if (!workspace) return;
+  const fetchClients = async () => {
+    if (!workspace) return;
 
-      try {
-        setLoading(true);
-        // Note: The 'clients' table might not exist yet if you haven't run the migration.
-        // This query will fail gracefully if the table is missing.
-        const { data, error } = await supabase
-          .from('clients' as any) // Cast to any until types are updated
-          .select('*')
-          .eq('workspace_id', workspace.id)
-          .order('name');
+    try {
+      setLoading(true);
+      const { data, error } = await supabase
+        .from('clients' as any)
+        .select('*')
+        .eq('workspace_id', workspace.id)
+        .order('name');
 
-        if (error) throw error;
-        setClients(data as Client[]);
-      } catch (err: any) {
-        console.error('Error fetching clients:', err);
-        setError(err.message);
-      } finally {
-        setLoading(false);
-      }
+      if (error) throw error;
+      setClients(data as Client[]);
+    } catch (err: any) {
+      console.error('Error fetching clients:', err);
+      setError(err.message);
+    } finally {
+      setLoading(false);
     }
+  };
 
+  useEffect(() => {
     fetchClients();
   }, [workspace]);
 
-  return { clients, loading, error };
+  const createClient = async (input: CreateClientInput) => {
+    if (!workspace) throw new Error('No workspace selected');
+
+    try {
+      const { data, error } = await supabase
+        .from('clients' as any)
+        .insert({
+          ...input,
+          workspace_id: workspace.id,
+        })
+        .select()
+        .single();
+
+      if (error) throw error;
+      
+      // Update local state
+      setClients(prev => [...prev, data as Client]);
+      return data as Client;
+    } catch (err: any) {
+      console.error('Error creating client:', err);
+      throw err;
+    }
+  };
+
+  return { clients, loading, error, createClient, refresh: fetchClients };
 }

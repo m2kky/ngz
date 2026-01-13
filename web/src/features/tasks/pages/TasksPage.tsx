@@ -1,11 +1,12 @@
 import { useState } from "react";
 import { RecordSheet } from "@/components/records/RecordSheet";
 import { Button } from "@/components/ui/button";
-import { CheckSquare, Calendar, User, ArrowRight, Loader2 } from "lucide-react";
+import { CheckSquare, Calendar, User, ArrowRight, Loader2, Plus } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { isMobile } from "@/lib/utils";
 import { useTasks, type Task } from "../hooks/useTasks";
 import { format } from "date-fns";
+import { NewTaskDialog } from "../components/NewTaskDialog";
 
 export function TasksPage() {
   const [selectedTask, setSelectedTask] = useState<string | null>(null);
@@ -43,7 +44,12 @@ export function TasksPage() {
           <h1 className="text-2xl font-bold tracking-tight">Tasks</h1>
           <p className="text-muted-foreground">Manage your team tasks and projects.</p>
         </div>
-        <Button>New Task</Button>
+        <NewTaskDialog>
+          <Button>
+            <Plus className="mr-2 h-4 w-4" />
+            New Task
+          </Button>
+        </NewTaskDialog>
       </div>
 
       {loading ? (
@@ -59,7 +65,7 @@ export function TasksPage() {
           {tasks.map((task) => (
             <div
               key={task.id}
-              onClick={() => handleTaskClick(task.title)} // Using title as ID for mock sheet for now
+              onClick={() => handleTaskClick(task.id)}
               className="group flex items-center justify-between p-4 rounded-xl border bg-card text-card-foreground shadow-sm hover:shadow-md transition-all cursor-pointer hover:border-primary/50"
             >
               <div className="flex items-center gap-4">
@@ -94,7 +100,8 @@ export function TasksPage() {
       <RecordSheet 
         open={!!selectedTask} 
         onClose={() => setSelectedTask(null)} 
-        title={selectedTask || ""} 
+        recordId={selectedTask}
+        type="task"
       />
     </div>
   );

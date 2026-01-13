@@ -15,9 +15,10 @@ import type { Client } from "../hooks/useClients";
 interface ClientsTableProps {
   clients: Client[];
   isLoading: boolean;
+  onClientClick?: (clientId: string) => void;
 }
 
-export function ClientsTable({ clients, isLoading }: ClientsTableProps) {
+export function ClientsTable({ clients, isLoading, onClientClick }: ClientsTableProps) {
   if (isLoading) {
     return <div className="p-8 text-center text-muted-foreground">Loading clients...</div>;
   }
@@ -43,7 +44,11 @@ export function ClientsTable({ clients, isLoading }: ClientsTableProps) {
         </TableHeader>
         <TableBody>
           {clients.map((client) => (
-            <TableRow key={client.id}>
+            <TableRow 
+              key={client.id} 
+              className="cursor-pointer hover:bg-muted/50"
+              onClick={() => onClientClick && onClientClick(client.id)}
+            >
               <TableCell className="font-medium">
                 <div className="flex items-center gap-3">
                   <Avatar className="h-9 w-9">
@@ -58,6 +63,7 @@ export function ClientsTable({ clients, isLoading }: ClientsTableProps) {
                         target="_blank" 
                         rel="noreferrer" 
                         className="text-xs text-muted-foreground hover:text-primary flex items-center gap-1"
+                        onClick={(e) => e.stopPropagation()} // Prevent row click
                       >
                         {client.website.replace(/^https?:\/\//, '')}
                         <ExternalLink className="h-3 w-3" />
@@ -78,7 +84,7 @@ export function ClientsTable({ clients, isLoading }: ClientsTableProps) {
                 </div>
               </TableCell>
               <TableCell className="text-right">
-                <Button variant="ghost" size="icon">
+                <Button variant="ghost" size="icon" onClick={(e) => e.stopPropagation()}>
                   <MoreHorizontal className="h-4 w-4" />
                 </Button>
               </TableCell>

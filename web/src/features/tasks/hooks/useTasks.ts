@@ -16,36 +16,71 @@ export type Task = {
   updated_at: string;
 };
 
+export type CreateTaskInput = {
+  title: string;
+  status?: Task['status'];
+  priority?: Task['priority'];
+  due_date?: string | null;
+  client_id?: string | null;
+  project_id?: string | null;
+};
+
 export function useTasks() {
   const { workspace } = useWorkspace();
   const [tasks, setTasks] = useState<Task[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  useEffect(() => {
-    async function fetchTasks() {
-      if (!workspace) return;
+  const fetchTasks = async () => {
+    if (!workspace) return;
 
-      try {
-        setLoading(true);
-        const { data, error } = await supabase
-          .from('tasks' as any)
-          .select('*')
-          .eq('workspace_id', workspace.id)
-          .order('created_at', { ascending: false });
+    try {
+      setLoading(true);
+      const { data, error } = await supabase
+        .from('tasks' as any)
+        .select('*')
+        .eq('workspace_id', workspace.id)
+        .order('created_at', { ascending: false });
 
-        if (error) throw error;
-        setTasks(data as Task[]);
-      } catch (err: any) {
-        console.error('Error fetching tasks:', err);
-        setError(err.message);
-      } finally {
-        setLoading(false);
-      }
+      if (error) throw error;
+      setTasks(data as Task[]);
+    } catch (err: any) {
+      console.error('Error fetching tasks:', err);
+      setError(err.message);
+    } finally {
+      setLoading(false);
     }
+  };
 
+  useEffect(() => {
     fetchTasks();
   }, [workspace]);
 
-  return { tasks, loading, error };
+  const createTask = async (input: CreateTaskInput) => {
+    if (!workspace) throw new Error('No workspace selected');
+
+    try {
+      const { data, error } = await supabase
+        .from('tasks' as any)
+        .insert({
+          ...input,
+          workspace_id: workspace.id,
+          status: input.status || 'backlog',
+          priority: input.priority || 'medium',
+        })
+        .select()
+        .single();
+
+      if (error) throw error;
+
+      // Update local state
+      setTasks(prev => [data as Task, ...prev]);
+      return data as Task;
+    } catch (err: any) {
+      console.error('Error creating task:', err);
+      throw err;
+    }
+  };
+
+  return { tasks, loading, error, createTask, refresh: fetchTasks };
 }

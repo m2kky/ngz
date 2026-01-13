@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route, Navigate, Outlet } from "react-router-dom
 import { AppShell } from "@/components/layout/AppShell";
 import { DashboardPage } from "@/features/dashboard/pages/DashboardPage";
 import { ClientsPage } from "@/features/clients/pages/ClientsPage";
+import { ProjectsPage } from "@/features/projects/pages/ProjectsPage";
 import { TasksPage } from "@/features/tasks/pages/TasksPage";
 import { RecordPage } from "@/components/records/RecordPage";
 import { LoginPage } from "@/features/auth/pages/LoginPage";
@@ -39,6 +40,7 @@ function App() {
         <Route element={<ProtectedRoute />}>
           <Route path="/" element={<DashboardPage />} />
           <Route path="/clients" element={<ClientsPage />} />
+          <Route path="/projects" element={<ProjectsPage />} />
           <Route path="/tasks" element={<TasksPage />} />
           <Route path="/tasks/:taskId" element={<RecordPage />} />
         </Route>
