@@ -1,0 +1,376 @@
+{
+  "app": {
+    "name": "Ninja Gen Z"
+  },
+  "nav": {
+    "focus": "FOCUS",
+    "work": "WORK",
+    "assets": "ASSETS",
+    "management": "MANAGEMENT",
+    "dashboard": "Dashboard",
+    "myTasks": "My Tasks",
+    "inbox": "Inbox",
+    "projects": "Projects",
+    "contentStudio": "Content Studio",
+    "brandKit": "Brand Kit",
+    "strategyHub": "Strategy Hub",
+    "dojo": "Dojo",
+    "adCenter": "Ad Center",
+    "flashReports": "Flash Reports",
+    "ninjaFlows": "Ninja Flows",
+    "squad": "Squad",
+    "calendar": "Calendar",
+    "meetings": "Meetings",
+    "goals": "Goals",
+    "intel": "Intel",
+    "integrations": "Integrations",
+    "archives": "Archives",
+    "settings": "Settings",
+    "inviteNinja": "Invite Ninja",
+    "logout": "Log Out",
+    "search": "Search tasks, projects, people...",
+    "collapse": "Collapse sidebar",
+    "more": "More",
+    "tools": "TOOLS"
+  },
+  "dashboard": {
+    "welcomeMorning": "Good morning",
+    "welcomeAfternoon": "Good afternoon",
+    "welcomeEvening": "Good evening",
+    "tasksDueToday": "You have {count} tasks due today",
+    "meetingsScheduled": "and {count} meetings scheduled",
+    "viewTasks": "View Tasks",
+    "viewCalendar": "View Calendar",
+    "stats": {
+      "tasks": "Tasks",
+      "pending": "pending",
+      "projects": "Projects",
+      "active": "active",
+      "xp": "XP",
+      "points": "points",
+      "level": "Level",
+      "today": "today",
+      "new": "new",
+      "week": "week"
+    },
+    "recentActivity": "Recent Activity",
+    "quickActions": {
+      "title": "Quick Actions",
+      "newTask": "New Task",
+      "newProject": "New Project",
+      "viewReports": "View Reports",
+      "inviteTeam": "Invite Team"
+    },
+    "dueToday": "Due Today"
+  },
+  "taskModal": {
+    "title": {
+      "create": "Create New Task",
+      "edit": "Edit Task",
+      "view": "Task Details"
+    },
+    "tabs": {
+      "details": "Details",
+      "timeTrack": "Time Tracking"
+    },
+    "fields": {
+      "title": "Task Title",
+      "titlePlaceholder": "Enter task title...",
+      "description": "Description",
+      "descriptionPlaceholder": "Add description...",
+      "priority": "Priority",
+      "priorityPlaceholder": "Select Priority",
+      "status": "Status",
+      "statusPlaceholder": "Select Status",
+      "dueDate": "Due Date",
+      "dueDatePlaceholder": "Select Date",
+      "project": "Project",
+      "projectPlaceholder": "Select Project"
+    },
+    "buttons": {
+      "create": "Create",
+      "save": "Save Changes",
+      "cancel": "Cancel",
+      "edit": "Edit",
+      "delete": "Delete Task"
+    },
+    "priority": {
+      "urgent": "Urgent",
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    },
+    "status": {
+      "todo": "To Do",
+      "inProgress": "In Progress",
+      "review": "Review",
+      "done": "Done"
+    },
+    "stats": {
+      "comments": "comments",
+      "attachments": "attachments"
+    }
+  },
+  "tasks": {
+    "title": "My Tasks",
+    "board": "Board",
+    "list": "List",
+    "calendar": "Calendar",
+    "toDo": "To Do",
+    "inProgress": "In Progress",
+    "review": "Review",
+    "done": "Done",
+    "addTask": "Add Task",
+    "createTask": "Create Task",
+    "priority": {
+      "urgent": "Urgent",
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    },
+    "noTasks": "All caught up!",
+    "allCaughtUp": "All caught up! 🎉",
+    "noTasksDesc": "You've completed all your tasks.",
+    "dueDate": "Due Date",
+    "assignee": "Assignee",
+    "project": "Project",
+    "tags": "Tags"
+  },
+  "projects": {
+    "title": "Projects",
+    "all": "All",
+    "active": "Active",
+    "completed": "Completed",
+    "archived": "Archived",
+    "newProject": "New Project",
+    "tasks": "tasks",
+    "completed_tasks": "completed",
+    "due": "Due",
+    "noProjects": "No projects yet",
+    "noProjectsDesc": "Start building something amazing!",
+    "createProject": "Create Project"
+  },
+  "inbox": {
+    "title": "Inbox",
+    "all": "All",
+    "mentions": "Mentions",
+    "assigned": "Assigned",
+    "activity": "Activity",
+    "markAllRead": "Mark all read",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "earlier": "Earlier",
+    "noNotifications": "All caught up!",
+    "noNotificationsDesc": "No new notifications"
+  },
+  "dojo": {
+    "title": "Dojo",
+    "myProgress": "My Progress",
+    "leaderboard": "Leaderboard",
+    "achievements": "Achievements",
+    "level": "Level",
+    "xpToNext": "XP to Level",
+    "rank": "Rank",
+    "inWorkspace": "in Workspace",
+    "achievementsUnlocked": "Achievements Unlocked",
+    "thisMonth": "This Month"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "view": "View",
+    "close": "Close",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "confirm": "Confirm",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "more": "More",
+    "less": "Less",
+    "ago": "ago",
+    "minutes": "minutes",
+    "hours": "hours",
+    "days": "days"
+  },
+  "auth": {
+    "login": "Log In",
+    "signup": "Sign Up",
+    "logout": "Log Out",
+    "email": "Email",
+    "password": "Password",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "createAccount": "Create Account",
+    "welcome": "Welcome back, Ninja!"
+  },
+  "user": {
+    "profile": "My Profile",
+    "settings": "Settings",
+    "workspaceSettings": "Workspace Settings",
+    "level": "Level"
+  },
+  "strategyHub": {
+    "title": "Strategy Hub",
+    "desc": "Plan, execute, and track your marketing strategies using the SOSTAC® model.",
+    "newStrategy": "New Strategy",
+    "searchPlaceholder": "Search strategies...",
+    "filter": {
+      "all": "All",
+      "active": "Active",
+      "draft": "Draft",
+      "completed": "Completed"
+    },
+    "stats": {
+      "activeStrategies": "Active Strategies",
+      "totalStrategies": "Total Strategies",
+      "completionRate": "Completion Rate"
+    },
+    "wizard": {
+      "title": "Create New Strategy",
+      "desc": "Identify objectives and plan using the SOSTAC® Model.",
+      "steps": {
+        "setup": "Setup",
+        "situation": "Situation",
+        "objectives": "Objectives",
+        "strategy": "Strategy",
+        "tactics": "Tactics",
+        "action": "Action",
+        "control": "Control"
+      },
+      "fields": {
+        "strategyName": "Strategy Name",
+        "client": "Client / Brand",
+        "businessType": "Business Type",
+        "product": "Product (4Ps)",
+        "service": "Service (7Ps)",
+        "strengths": "Strengths",
+        "weaknesses": "Weaknesses",
+        "opportunities": "Opportunities",
+        "threats": "Threats",
+        "competitors": "Competitor Analysis",
+        "objectives": "SMART Goals",
+        "kpis": "Key Performance Indicators (KPIs)",
+        "segmentation": "Segmentation",
+        "targeting": "Targeting",
+        "positioning": "Positioning",
+        "personas": "Buyer Personas",
+        "roles": "Key Roles & Responsibilities",
+        "schedule": "Timeline & Schedule",
+        "budget": "Budget Allocation",
+        "tools": "Measurement Tools",
+        "reporting": "Reporting Frequency",
+        "contingency": "Contingency Plan"
+      },
+      "buttons": {
+        "back": "Back",
+        "next": "Next",
+        "create": "Create Strategy",
+        "add": "Add"
+      }
+    },
+    "dashboard": {
+      "overview": "Overview",
+      "situation": "Situation",
+      "plan": "Plan",
+      "edit": "Edit Strategy",
+      "close": "Close"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your workspace preferences",
+    "general": "General",
+    "members": "Members",
+    "integrations": "Integrations",
+    "billing": "Billing",
+    "workspaceProfile": "Workspace Profile",
+    "workspaceProfileDesc": "Update your workspace identity",
+    "workspaceLogo": "Workspace Logo",
+    "workspaceName": "Workspace Name",
+    "dangerZone": "Danger Zone",
+    "dangerZoneDesc": "Irreversible actions",
+    "deleteWorkspace": "Delete Workspace",
+    "deleteWorkspaceDesc": "Permanently remove your workspace and all data",
+    "savedSuccessfully": "Changes saved successfully",
+    "planOverview": "Plan Overview",
+    "planOverviewDesc": "Manage your billing and subscription",
+    "manageSubscription": "Manage Subscription",
+    "paymentMethods": "Payment Methods",
+    "theme": "Theme & Appearance",
+    "themeDesc": "Customize your workspace look and feel",
+    "brandColor": "Brand Color",
+    "themeVariant": "Theme Variant",
+    "workspaceBackground": "Workspace Background",
+    "workspaceBackgroundDesc": "Set a custom wallpaper or gradient",
+    "default": "Default",
+    "image": "Image",
+    "gradient": "Gradient",
+    "usingDefaultTheme": "Using standard theme background",
+    "imageUrl": "Image URL",
+    "pasteLink": "Paste a direct link to an image (JPG, PNG, WebP)",
+    "chooseGradient": "Choose Gradient",
+    "backgroundOverlay": "Background Overlay Opacity",
+    "opacityDesc": "Adjust opacity to ensure text remains readable on top of your background."
+  },
+  "goals": {
+    "title": "Goals & OKRs",
+    "newGoal": "New Goal",
+    "active": "Active",
+    "completed": "Completed",
+    "overdue": "Overdue",
+    "keyResults": "Key Results",
+    "progress": "Progress",
+    "dueDate": "Due Date",
+    "owner": "Owner",
+    "noGoals": "No goals yet",
+    "createFirst": "Create your first goal to start tracking progress"
+  },
+  "comments": {
+    "title": "Comments",
+    "addComment": "Add a comment...",
+    "reply": "Reply",
+    "edit": "Edit",
+    "delete": "Delete",
+    "noComments": "No comments yet"
+  },
+  "files": {
+    "title": "Files & Attachments",
+    "upload": "Upload File",
+    "download": "Download",
+    "preview": "Preview",
+    "delete": "Delete",
+    "noFiles": "No files attached",
+    "version": "Version"
+  },
+  "agenda": {
+    "title": "Meeting Agenda",
+    "addItem": "Add agenda item...",
+    "duration": "Duration",
+    "presenter": "Presenter",
+    "completed": "Completed",
+    "pending": "Pending"
+  },
+  "workload": {
+    "title": "Team Workload",
+    "capacity": "Capacity",
+    "allocated": "Allocated",
+    "utilization": "Utilization",
+    "overloaded": "Overloaded",
+    "optimal": "Optimal",
+    "underutilized": "Underutilized"
+  },
+  "clientPortal": {
+    "title": "Client Portal",
+    "viewReport": "View Report",
+    "viewStrategy": "View Strategy",
+    "submitFeedback": "Submit Feedback",
+    "rating": "Rating",
+    "thankYou": "Thank you for your feedback!"
+  }
+}

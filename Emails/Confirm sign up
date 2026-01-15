@@ -1,0 +1,10 @@
+<h2>Confirm your email</h2>
+
+<p>Your verification code is:</p>
+
+<h1 style="font-size: 32px; letter-spacing: 5px; background: #1a1a2e; color: #ccff00; padding: 20px; text-align: center; border-radius: 8px; font-family: monospace;">
+  {{ .Token }}
+</h1>
+
+<p>Enter this code in the app to verify your email.</p>
+<p>This code expires in 24 hours.</p>

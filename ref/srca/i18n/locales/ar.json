@@ -1,0 +1,376 @@
+{
+  "app": {
+    "name": "نينجا جين زد"
+  },
+  "nav": {
+    "focus": "التركيز",
+    "work": "العمل",
+    "assets": "الأصول",
+    "management": "الإدارة",
+    "dashboard": "لوحة التحكم",
+    "myTasks": "مهامي",
+    "inbox": "البريد الوارد",
+    "projects": "المشاريع",
+    "contentStudio": "استوديو المحتوى",
+    "brandKit": "أدوات العلامة التجارية",
+    "strategyHub": "مركز الاستراتيجية",
+    "dojo": "الدوجو",
+    "adCenter": "مركز الإعلانات",
+    "flashReports": "التقارير السريعة",
+    "ninjaFlows": "تدفقات النينجا",
+    "squad": "الفريق",
+    "calendar": "التقويم",
+    "meetings": "الاجتماعات",
+    "goals": "الأهداف",
+    "intel": "المعلومات",
+    "integrations": "التكاملات",
+    "archives": "الأرشيف",
+    "settings": "الإعدادات",
+    "inviteNinja": "دعوة نينجا",
+    "logout": "تسجيل الخروج",
+    "search": "البحث في المهام، المشاريع، الأشخاص...",
+    "collapse": "طي الشريط الجانبي",
+    "more": "المزيد",
+    "tools": "الأدوات"
+  },
+  "dashboard": {
+    "welcomeMorning": "صباح الخير",
+    "welcomeAfternoon": "مساء الخير",
+    "welcomeEvening": "مساء الخير",
+    "tasksDueToday": "لديك {count} مهام مستحقة اليوم",
+    "meetingsScheduled": "و {count} اجتماعات مجدولة",
+    "viewTasks": "عرض المهام",
+    "viewCalendar": "عرض التقويم",
+    "stats": {
+      "tasks": "المهام",
+      "pending": "قيد الانتظار",
+      "projects": "المشاريع",
+      "active": "نشطة",
+      "xp": "نقاط الخبرة",
+      "points": "نقطة",
+      "level": "المستوى",
+      "today": "اليوم",
+      "new": "جديد",
+      "week": "هذا الأسبوع"
+    },
+    "recentActivity": "النشاط الأخير",
+    "quickActions": {
+      "title": "إجراءات سريعة",
+      "newTask": "مهمة جديدة",
+      "newProject": "مشروع جديد",
+      "viewReports": "عرض التقارير",
+      "inviteTeam": "دعوة الفريق"
+    },
+    "dueToday": "مستحقة اليوم"
+  },
+  "taskModal": {
+    "title": {
+      "create": "إنشاء مهمة جديدة",
+      "edit": "تعديل المهمة",
+      "view": "تفاصيل المهمة"
+    },
+    "tabs": {
+      "details": "التفاصيل",
+      "timeTrack": "تتبع الوقت"
+    },
+    "fields": {
+      "title": "عنوان المهمة",
+      "titlePlaceholder": "أدخل عنوان المهمة...",
+      "description": "الوصف",
+      "descriptionPlaceholder": "أضف وصفاً للمهمة...",
+      "priority": "الأولوية",
+      "priorityPlaceholder": "اختر الأولوية",
+      "status": "الحالة",
+      "statusPlaceholder": "اختر الحالة",
+      "dueDate": "تاريخ الاستحقاق",
+      "dueDatePlaceholder": "اختر التاريخ",
+      "project": "المشروع",
+      "projectPlaceholder": "اختر المشروع"
+    },
+    "buttons": {
+      "create": "إنشاء",
+      "save": "حفظ التغييرات",
+      "cancel": "إلغاء",
+      "edit": "تعديل",
+      "delete": "حذف المهمة"
+    },
+    "priority": {
+      "urgent": "عاجل",
+      "high": "مرتفع",
+      "medium": "متوسط",
+      "low": "منخفض"
+    },
+    "status": {
+      "todo": "للعمل",
+      "inProgress": "قيد التنفيذ",
+      "review": "للمراجعة",
+      "done": "مكتمل"
+    },
+    "stats": {
+      "comments": "تعليق",
+      "attachments": "مرفق"
+    }
+  },
+  "tasks": {
+    "title": "مهامي",
+    "board": "لوحة",
+    "list": "قائمة",
+    "calendar": "تقويم",
+    "toDo": "للتنفيذ",
+    "inProgress": "قيد التنفيذ",
+    "review": "للمراجعة",
+    "done": "مكتمل",
+    "addTask": "إضافة مهمة",
+    "createTask": "إنشاء مهمة",
+    "priority": {
+      "urgent": "عاجل",
+      "high": "عالي",
+      "medium": "متوسط",
+      "low": "منخفض"
+    },
+    "noTasks": "كل شيء منجز!",
+    "allCaughtUp": "كل شيء منجز! 🎉",
+    "noTasksDesc": "لقد أكملت جميع مهامك.",
+    "dueDate": "تاريخ الاستحقاق",
+    "assignee": "المسؤول",
+    "project": "المشروع",
+    "tags": "الوسوم"
+  },
+  "projects": {
+    "title": "المشاريع",
+    "all": "الكل",
+    "active": "نشطة",
+    "completed": "مكتملة",
+    "archived": "مؤرشفة",
+    "newProject": "مشروع جديد",
+    "tasks": "مهام",
+    "completed_tasks": "مكتملة",
+    "due": "الاستحقاق",
+    "noProjects": "لا توجد مشاريع بعد",
+    "noProjectsDesc": "ابدأ ببناء شيء مذهل!",
+    "createProject": "إنشاء مشروع"
+  },
+  "inbox": {
+    "title": "البريد الوارد",
+    "all": "الكل",
+    "mentions": "الإشارات",
+    "assigned": "المُسندة",
+    "activity": "النشاط",
+    "markAllRead": "تحديد الكل كمقروء",
+    "today": "اليوم",
+    "yesterday": "أمس",
+    "earlier": "سابقاً",
+    "noNotifications": "كل شيء محدث!",
+    "noNotificationsDesc": "لا توجد إشعارات جديدة"
+  },
+  "dojo": {
+    "title": "الدوجو",
+    "myProgress": "تقدمي",
+    "leaderboard": "قائمة المتصدرين",
+    "achievements": "الإنجازات",
+    "level": "المستوى",
+    "xpToNext": "نقاط للمستوى",
+    "rank": "الترتيب",
+    "inWorkspace": "في مساحة العمل",
+    "achievementsUnlocked": "الإنجازات المفتوحة",
+    "thisMonth": "هذا الشهر"
+  },
+  "common": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "create": "إنشاء",
+    "view": "عرض",
+    "close": "إغلاق",
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "success": "نجاح",
+    "confirm": "تأكيد",
+    "search": "بحث",
+    "filter": "تصفية",
+    "sort": "ترتيب",
+    "more": "المزيد",
+    "less": "أقل",
+    "ago": "منذ",
+    "minutes": "دقائق",
+    "hours": "ساعات",
+    "days": "أيام"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "signup": "إنشاء حساب",
+    "logout": "تسجيل الخروج",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "noAccount": "ليس لديك حساب؟",
+    "hasAccount": "لديك حساب بالفعل؟",
+    "createAccount": "إنشاء حساب",
+    "welcome": "مرحباً بعودتك، نينجا!"
+  },
+  "user": {
+    "profile": "ملفي الشخصي",
+    "settings": "الإعدادات",
+    "workspaceSettings": "إعدادات مساحة العمل",
+    "level": "المستوى"
+  },
+  "strategyHub": {
+    "title": "مركز الاستراتيجية",
+    "desc": "خطط ونفذ وتتبع استراتيجياتك التسويقية باستخدام نموذج SOSTAC®.",
+    "newStrategy": "استراتيجية جديدة",
+    "searchPlaceholder": "بحث في الاستراتيجيات...",
+    "filter": {
+      "all": "الكل",
+      "active": "نشطة",
+      "draft": "مسودة",
+      "completed": "مكتملة"
+    },
+    "stats": {
+      "activeStrategies": "الاستراتيجيات النشطة",
+      "totalStrategies": "إجمالي الاستراتيجيات",
+      "completionRate": "معدل الإكمال"
+    },
+    "wizard": {
+      "title": "إنشاء استراتيجية جديدة",
+      "desc": "حدد الأهداف وخطط باستخدام نموذج SOSTAC®.",
+      "steps": {
+        "setup": "الإعداد",
+        "situation": "الوضع الحالي",
+        "objectives": "الأهداف",
+        "strategy": "الاستراتيجية",
+        "tactics": "التكتيكات",
+        "action": "الإجراءات",
+        "control": "التحكم"
+      },
+      "fields": {
+        "strategyName": "اسم الاستراتيجية",
+        "client": "العميل / العلامة التجارية",
+        "businessType": "نوع العمل",
+        "product": "المنتج (4Ps)",
+        "service": "الخدمة (7Ps)",
+        "strengths": "نقاط القوة",
+        "weaknesses": "نقاط الضعف",
+        "opportunities": "الفرص",
+        "threats": "التهديدات",
+        "competitors": "تحليل المنافسين",
+        "objectives": "أهداف ذكية (SMART)",
+        "kpis": "مؤشرات الأداء الرئيسية (KPIs)",
+        "segmentation": "التقسيم",
+        "targeting": "الاستهداف",
+        "positioning": "التموضع",
+        "personas": "شخصيات المشتري",
+        "roles": "الأدوار والمسؤوليات الرئيسية",
+        "schedule": "الجدول الزمني",
+        "budget": "تخصيص الميزانية",
+        "tools": "أدوات القياس",
+        "reporting": "تكرار التقارير",
+        "contingency": "خطة الطوارئ"
+      },
+      "buttons": {
+        "back": "رجوع",
+        "next": "التالي",
+        "create": "إنشاء الاستراتيجية",
+        "add": "إضافة"
+      }
+    },
+    "dashboard": {
+      "overview": "نظرة عامة",
+      "situation": "الوضع الحالي",
+      "plan": "الخطة",
+      "edit": "تعديل الاستراتيجية",
+      "close": "إغلاق"
+    }
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "subtitle": "إدارة تفضيلات مساحة العمل الخاصة بك",
+    "general": "عام",
+    "members": "الأعضاء",
+    "integrations": "التكاملات",
+    "billing": "الفوترة",
+    "workspaceProfile": "ملف مساحة العمل",
+    "workspaceProfileDesc": "تحديث هوية مساحة العمل",
+    "workspaceLogo": "شعار مساحة العمل",
+    "workspaceName": "اسم مساحة العمل",
+    "dangerZone": "منطقة الخطر",
+    "dangerZoneDesc": "إجراءات لا رجعة فيها",
+    "deleteWorkspace": "حذف مساحة العمل",
+    "deleteWorkspaceDesc": "حذف مساحة العمل وجميع البيانات نهائياً",
+    "savedSuccessfully": "تم حفظ التغييرات بنجاح",
+    "planOverview": "نظرة عامة على الخطة",
+    "planOverviewDesc": "إدارة الفواتير والاشتراك",
+    "manageSubscription": "إدارة الاشتراك",
+    "paymentMethods": "طرق الدفع",
+    "theme": "المظهر والسمات",
+    "themeDesc": "تخصيص شكل ومظهر مساحة العمل",
+    "brandColor": "لون العلامة التجارية",
+    "themeVariant": "نمط السمة",
+    "workspaceBackground": "خلفية مساحة العمل",
+    "workspaceBackgroundDesc": "تعيين خلفية مخصصة أو تدرج لوني",
+    "default": "الافتراضي",
+    "image": "صورة",
+    "gradient": "تدرج",
+    "usingDefaultTheme": "يتم استخدام خلفية السمة القياسية",
+    "imageUrl": "رابط الصورة",
+    "pasteLink": "الصق رابطاً مباشراً للصورة (JPG, PNG, WebP)",
+    "chooseGradient": "اختر التدرج",
+    "backgroundOverlay": "شفافية غطاء الخلفية",
+    "opacityDesc": "اضبط الشفافية لضمان قراءة النص بوضوح فوق الخلفية."
+  },
+  "goals": {
+    "title": "الأهداف و النتائج الرئيسية",
+    "newGoal": "هدف جديد",
+    "active": "نشط",
+    "completed": "مكتمل",
+    "overdue": "متأخر",
+    "keyResults": "النتائج الرئيسية",
+    "progress": "التقدم",
+    "dueDate": "تاريخ الاستحقاق",
+    "owner": "المسؤول",
+    "noGoals": "لا توجد أهداف بعد",
+    "createFirst": "أنشئ هدفك الأول لبدء تتبع التقدم"
+  },
+  "comments": {
+    "title": "التعليقات",
+    "addComment": "أضف تعليقاً...",
+    "reply": "رد",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "noComments": "لا توجد تعليقات بعد"
+  },
+  "files": {
+    "title": "الملفات والمرفقات",
+    "upload": "رفع ملف",
+    "download": "تحميل",
+    "preview": "معاينة",
+    "delete": "حذف",
+    "noFiles": "لا توجد ملفات مرفقة",
+    "version": "الإصدار"
+  },
+  "agenda": {
+    "title": "جدول أعمال الاجتماع",
+    "addItem": "أضف بند جدول أعمال...",
+    "duration": "المدة",
+    "presenter": "المقدم",
+    "completed": "مكتمل",
+    "pending": "قيد الانتظار"
+  },
+  "workload": {
+    "title": "عبء العمل",
+    "capacity": "السعة",
+    "allocated": "المخصص",
+    "utilization": "الاستخدام",
+    "overloaded": "محمّل زيادة",
+    "optimal": "مثالي",
+    "underutilized": "غير مستغل"
+  },
+  "clientPortal": {
+    "title": "بوابة العميل",
+    "viewReport": "عرض التقرير",
+    "viewStrategy": "عرض الاستراتيجية",
+    "submitFeedback": "إرسال الملاحظات",
+    "rating": "التقييم",
+    "thankYou": "شكراً لملاحظاتك!"
+  }
+}

@@ -26,9 +26,9 @@ export function RecordPage() {
             breadcrumbs={["Tasks", "Ninjawy-123"]}
           />
         </div>
-        <PropertiesRow />
+        <PropertiesRow properties={[]} />
         <RecordBody />
-        <CommentsActivity />
+        <CommentsActivity recordType="task" recordId="" />
       </div>
     </div>
   );
