@@ -1,30 +1,31 @@
 import { useDroppable } from "@dnd-kit/core";
-import type { Task } from "@/features/tasks/types";
-import { BoardCard } from "./BoardCard";
-import { cn } from "@/lib/utils";
 import { SortableContext, verticalListSortingStrategy } from "@dnd-kit/sortable";
+import type { Task } from "@/features/tasks/types";
+import { cn } from "@/lib/utils";
+import { BoardCard } from "./BoardCard";
 
 interface BoardColumnProps {
-  id: string;
+  id: Task['status'];
   title: string;
   tasks: Task[];
+  onTaskClick: (taskId: string) => void;
 }
 
-export function BoardColumn({ id, title, tasks }: BoardColumnProps) {
+export function BoardColumn({ id, title, tasks, onTaskClick }: BoardColumnProps) {
   const { setNodeRef, isOver } = useDroppable({
-    id: id,
+    id,
+    data: {
+      type: "Column",
+      status: id,
+    },
   });
 
   return (
-    <div className="flex-none w-80 flex flex-col h-full rounded-lg bg-[#191919] border border-[#2c2c2c]">
-      {/* Column Header */}
-      <div className="p-3 flex items-center justify-between border-b border-[#2c2c2c]">
-        <div className="flex items-center gap-2">
-          <h3 className="font-semibold text-sm text-foreground/90">{title}</h3>
-          <span className="text-xs text-muted-foreground bg-[#2c2c2c] px-2 py-0.5 rounded-full">
-            {tasks.length}
-          </span>
-        </div>
+    <div className="flex flex-col min-w-[320px] h-full bg-[#1a1a1a] rounded-lg border border-[#2c2c2c]">
+      {/* Header */}
+      <div className="flex items-center justify-between p-4 border-b border-[#2c2c2c]">
+        <h3 className="text-sm font-medium">{title}</h3>
+        <span className="text-xs text-muted-foreground">{tasks.length}</span>
       </div>
 
       {/* Droppable Area */}
@@ -37,7 +38,7 @@ export function BoardColumn({ id, title, tasks }: BoardColumnProps) {
       >
         <SortableContext items={tasks.map(t => t.id)} strategy={verticalListSortingStrategy}>
           {tasks.map((task) => (
-            <BoardCard key={task.id} task={task} />
+            <BoardCard key={task.id} task={task} onTaskClick={onTaskClick} />
           ))}
         </SortableContext>
         {tasks.length === 0 && (

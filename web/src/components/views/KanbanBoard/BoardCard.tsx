@@ -8,9 +8,10 @@ import { format } from "date-fns";
 interface BoardCardProps {
   task: Task;
   isOverlay?: boolean;
+  onTaskClick?: (taskId: string) => void;
 }
 
-export function BoardCard({ task, isOverlay }: BoardCardProps) {
+export function BoardCard({ task, isOverlay, onTaskClick }: BoardCardProps) {
   const {
     attributes,
     listeners,
@@ -45,6 +46,14 @@ export function BoardCard({ task, isOverlay }: BoardCardProps) {
       style={style}
       {...attributes}
       {...listeners}
+      onClick={(e) => {
+        // Only open if not dragging and callback exists
+        if (!isDragging && onTaskClick && !isOverlay) {
+          // Prevent drag start if just clicking
+          e.stopPropagation();
+          onTaskClick(task.id);
+        }
+      }}
       className={cn(
         "group relative flex flex-col gap-2 p-3 rounded-md bg-[#232323] border border-[#333] hover:border-[#444] shadow-sm transition-all cursor-grab active:cursor-grabbing",
         isDragging && "opacity-50",

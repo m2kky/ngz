@@ -14,7 +14,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 
-export const columns: ColumnDef<Task>[] = [
+export const createColumns = (onTaskClick: (taskId: string) => void): ColumnDef<Task>[] => [
   {
     id: "select",
     header: ({ table }) => (
@@ -55,7 +55,10 @@ export const columns: ColumnDef<Task>[] = [
     cell: ({ row }) => {
       return (
         <div className="flex space-x-2">
-          <span className="max-w-[500px] truncate font-medium">
+          <span 
+            className="max-w-[500px] truncate font-medium cursor-pointer hover:text-primary" 
+            onClick={() => onTaskClick(row.original.id)}
+          >
             {row.getValue("title")}
           </span>
         </div>
@@ -124,7 +127,7 @@ export const columns: ColumnDef<Task>[] = [
               Copy task ID
             </DropdownMenuItem>
             <DropdownMenuSeparator />
-            <DropdownMenuItem>View details</DropdownMenuItem>
+            <DropdownMenuItem onClick={() => onTaskClick(task.id)}>View details</DropdownMenuItem>
             <DropdownMenuItem className="text-destructive">Delete task</DropdownMenuItem>
           </DropdownMenuContent>
         </DropdownMenu>

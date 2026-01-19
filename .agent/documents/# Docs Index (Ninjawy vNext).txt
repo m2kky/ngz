@@ -1,0 +1,21 @@
+# Docs Index (Ninjawy vNext)
+
+الملفات دي بتوصف المنتج وتجربة المستخدم (UX) والـ IA بعيد عن التنفيذ البرمجي.
+
+## المحتويات
+- 01_VISION_SCOPE.md
+- 02_INFORMATION_ARCHITECTURE.md
+- 03_NAVIGATION_SHELL.md
+- 04_RECORD_PAGE_MODEL.md
+- 05_VIEWS_FILTERS_SAVED_VIEWS.md
+- 06_PROPERTIES_RELATIONS_AUTOMATIONS.md
+- 07_RBAC_ROLES.md
+- 08_MVP_ROADMAP.md
+
+## مصطلحات سريعة
+- Workspace: مساحة عمل (وكالة/فريق)
+- Client: عميل
+- Project: مشروع
+- Task: مهمة
+- Record: عنصر داخل قاعدة بيانات (صفحة/سجل)
+- Database View: طريقة عرض محفوظة (Table/Board/Calendar…)

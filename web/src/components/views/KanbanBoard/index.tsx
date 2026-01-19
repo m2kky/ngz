@@ -22,6 +22,7 @@ interface KanbanBoardProps {
   tasks: Task[];
   loading: boolean;
   onUpdateTask: (taskId: string, updates: Partial<Task>) => Promise<void>;
+  onTaskClick: (taskId: string) => void;
 }
 
 const COLUMNS: { id: Task['status'], title: string }[] = [
@@ -32,7 +33,7 @@ const COLUMNS: { id: Task['status'], title: string }[] = [
   { id: 'done', title: 'Done' },
 ];
 
-export function KanbanBoard({ tasks, loading, onUpdateTask }: KanbanBoardProps) {
+export function KanbanBoard({ tasks, loading, onUpdateTask, onTaskClick }: KanbanBoardProps) {
   const [activeId, setActiveId] = useState<string | null>(null);
 
   const sensors = useSensors(
@@ -114,6 +115,7 @@ export function KanbanBoard({ tasks, loading, onUpdateTask }: KanbanBoardProps) 
             id={col.id}
             title={col.title}
             tasks={tasksByStatus[col.id]}
+            onTaskClick={onTaskClick}
           />
         ))}
       </div>
